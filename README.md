@@ -7,9 +7,9 @@ Based in Bavaria, Germany, and Tokyo, Japan — my second home, where I spend as
 <p align="left">
   <img src="https://img.shields.io/badge/Swift-6.0-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift 6" />
   <img src="https://img.shields.io/badge/SwiftUI-iOS_%7C_iPadOS_%7C_macOS-007AFF?style=flat-square&logo=apple&logoColor=white" alt="SwiftUI" />
-  <img src="https://img.shields.io/badge/React-18_%2F_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Node.js-22-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-8A2BE2?style=flat-square" alt="Model Context Protocol" />
   <img src="https://img.shields.io/badge/Figma-Design_Systems-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
   <img src="https://img.shields.io/badge/Languages-DE_%7C_EN_%7C_JA-informational?style=flat-square" alt="German, English, Japanese" />
@@ -31,7 +31,7 @@ For over 25 years, I have worked as a design engineer and systems architect, bri
 | :--- | :--- | :--- | :--- | :--- |
 | **FeedKeeper** | Native App (iOS, iPadOS, macOS) & Server | Available on the App Store | Swift 6, SwiftUI, SQLite FTS5, WebKit, Node.js Core, MCP | [feedkeeper.cloud](https://feedkeeper.cloud) · [App Store](https://apps.apple.com/app/id6819176523) · [Open Source Core](https://github.com/visualfusion/feedkeeper) |
 | **LumiGlass** | Native Smart Home Client (iOS, iPadOS, macOS) | In development | Swift 6, SwiftUI, Apple HomeKit, Home Assistant WebSockets | [lumiglass.app](https://lumiglass.app) · [Roadmap](https://www.visualfusion.de/lumiglass#roadmap) |
-| **visualfusion** | Agency Website (DE / EN / JA) | Live | React 19, Vite 8 SSG, Three.js WebGL, Tailwind CSS v4, Umami | [visualfusion.de](https://www.visualfusion.de) |
+| **visualfusion** | Agency Website (DE / EN / JA) | Live | React 19, Vite SSG, Three.js WebGL, Tailwind CSS v4, Umami | [visualfusion.de](https://www.visualfusion.de) |
 | **Portfolio** | Headless SPA & Content Management (DE / EN / JA) | Live | React 18, Vite SSG, Craft CMS 5, GraphQL, Cloudflare Workers | [christianhamann.de](https://christianhamann.de) |
 
 ---
@@ -98,11 +98,11 @@ A native smart home client unifying Apple HomeKit and Home Assistant into a cohe
 
 <p align="left">
   <img src="https://img.shields.io/badge/Figma-Design_Systems-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/React-18_%2F_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-v3_%2F_v4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Three.js-WebGL_3D-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-  <img src="https://img.shields.io/badge/Vite-7_%2F_8-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
 </p>
 
 - Figma, Sketch, Adobe Creative Cloud, Affinity Suite
@@ -116,7 +116,7 @@ A native smart home client unifying Apple HomeKit and Home Assistant into a cohe
 ### Backend, APIs & Infrastructure
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Node.js-22-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/MCP-Streamable_HTTP-8A2BE2?style=flat-square" alt="Model Context Protocol" />
   <img src="https://img.shields.io/badge/PHP-8.4-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.4" />
   <img src="https://img.shields.io/badge/Craft_CMS_5-GraphQL-E5422B?style=flat-square&logo=craftcms&logoColor=white" alt="Craft CMS 5" />
