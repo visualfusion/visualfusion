@@ -1,8 +1,6 @@
 # Christian Hamann
 
-Senior UI/UX Architect and Software Developer. Founder of [visualfusion](https://www.visualfusion.de).
-
-Based in Bavaria, Germany, and Tokyo, Japan — my second home, where I spend as much time as possible.
+Senior UI/UX Architect and Software Developer. Founder of [visualfusion](https://www.visualfusion.de/en).
 
 <p align="left">
   <img src="https://img.shields.io/badge/Swift-6.0-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift 6" />
@@ -15,40 +13,38 @@ Based in Bavaria, Germany, and Tokyo, Japan — my second home, where I spend as
   <img src="https://img.shields.io/badge/Languages-DE_%7C_EN_%7C_JA-informational?style=flat-square" alt="German, English, Japanese" />
 </p>
 
-For over 25 years, I have worked as a design engineer and systems architect, bridging interface design in Figma with robust code. My work spans native Apple applications written in Swift, high-performance web applications with headless architectures, AI-ready services built on the Model Context Protocol, and independent, self-hosted infrastructure.
+I have designed and built software for over 25 years, moving between interface work in Figma and production code in Swift, TypeScript, and Node.js. I run [visualfusion](https://www.visualfusion.de/en) in Traunstein, Bavaria, and spend as much time as I can in Tokyo.
 
----
-
-## Studio & Practice
-
-**[visualfusion](https://www.visualfusion.de)** is my digital agency and software studio based in Traunstein, Germany. We design and engineer bespoke web platforms, native mobile applications, and holistic brand identities for clients across Europe, with an emphasis on typographic clarity, fluid interactions, and long-term maintainability.
+Most of my current work goes into native Apple apps, self-hosted tools with Model Context Protocol support, and client web platforms.
 
 ---
 
 ## Selected Projects
 
-| Project | Platform / Type | Status | Core Architecture | Links |
+| Project | Type | Status | Stack | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **FeedKeeper** | Native App (iOS, iPadOS, macOS) & Server | Available on the App Store | Swift 6, SwiftUI, SQLite FTS5, WebKit, Node.js Core, MCP | [feedkeeper.cloud](https://feedkeeper.cloud) · [App Store](https://apps.apple.com/app/id6819176523) · [Open Source Core](https://github.com/visualfusion/feedkeeper) |
-| **LumiGlass** | Native Smart Home Client (iOS, iPadOS, macOS) | In development | Swift 6, SwiftUI, Apple HomeKit, Home Assistant WebSockets | [lumiglass.app](https://lumiglass.app) · [Roadmap](https://www.visualfusion.de/lumiglass#roadmap) |
-| **visualfusion** | Agency Website (DE / EN / JA) | Live | React 19, Vite SSG, Three.js WebGL, Tailwind CSS v4, Umami | [visualfusion.de](https://www.visualfusion.de) |
-| **Portfolio** | Headless SPA & Content Management (DE / EN / JA) | Live | React 18, Vite SSG, Craft CMS 5, GraphQL, Cloudflare Workers | [christianhamann.de](https://christianhamann.de) |
+| **FeedKeeper** | Native App (iOS, iPadOS, macOS) & Server | App Store & Open Source | Swift 6, SwiftUI, SQLite FTS5, Node.js, MCP | [feedkeeper.cloud](https://feedkeeper.cloud) · [App Store](https://apps.apple.com/app/id6819176523) · [GitHub](https://github.com/visualfusion/feedkeeper) |
+| **ProjectPulse** | Native macOS App & Antigravity Plugin | Free & Open Source | Swift 6, SwiftUI, Liquid Glass, TypeScript, MCP | [visualfusion.de/projectpulse](https://www.visualfusion.de/en/projectpulse) · [Plugin](https://github.com/visualfusion/projectpulse) · [Homebrew Tap](https://github.com/visualfusion/homebrew-tap) |
+| **LumiGlass** | Native Smart Home Client (iOS, iPadOS, macOS) | In development | Swift 6, SwiftUI, HomeKit, Home Assistant WebSockets | [lumiglass.app](https://lumiglass.app) · [Roadmap](https://www.visualfusion.de/en/lumiglass#roadmap) |
+| **visualfusion** | Agency Website (DE / EN / JA) | Live | React, Vite SSG, Three.js WebGL, Tailwind CSS, Umami | [visualfusion.de](https://www.visualfusion.de/en) |
+| **Portfolio** | Headless SPA & CMS (DE / EN / JA) | Live | React, Vite SSG, Craft CMS 5, GraphQL, Cloudflare Workers | [christianhamann.de](https://christianhamann.de) |
 
 ---
 
-## Native Applications in Detail
+## Products & Open Source
 
 ### FeedKeeper
-A high-end editorial RSS reader designed natively for the Apple ecosystem, available on the App Store for iPhone, iPad, and Mac.
 
-[**Download on the App Store ↗**](https://apps.apple.com/app/id6819176523) &nbsp;·&nbsp; [**Visit feedkeeper.cloud ↗**](https://feedkeeper.cloud) &nbsp;·&nbsp; [**Open Source Server Core (GitHub) ↗**](https://github.com/visualfusion/feedkeeper)
+An editorial reader for RSS, Atom, JSON Feeds, Bluesky, Mastodon, podcasts, and YouTube channels, built for iPhone, iPad, and Mac alongside a self-hosted server.
 
-- Built strictly with Swift 6 and SwiftUI, adhering to strict concurrency and zero external Swift package dependencies.
-- Features a personalized editorial newspaper issue ("Deine Zeitung"), offline reading with delta synchronization, and sub-millisecond local full-text search powered by SQLite FTS5.
-- Localized in German, English, and Japanese, including Japanese phrase-aware line breaking in the reader.
-- Accompanied by a commercial cloud edition with AI curation that writes in the reader's language.
+[App Store](https://apps.apple.com/app/id6819176523) · [feedkeeper.cloud](https://feedkeeper.cloud) · [Open Source Server (GitHub)](https://github.com/visualfusion/feedkeeper)
 
-#### FeedKeeper Core (Open Source)
+- Written in Swift 6 and SwiftUI with zero external Swift package dependencies.
+- Includes a curated newspaper edition ("Deine Zeitung"), offline reading with delta sync, local SQLite FTS5 search, notes with Markdown export, and native `AVPlayer` audio and video playback with chapter markers.
+- Supports Passkeys, Sign in with Apple, and a Safari feed preview extension. Localized in German, English, and Japanese, including phrase-aware Japanese line breaking.
+- Works with [FeedKeeper Cloud](https://feedkeeper.cloud) (with AI curation in your reading language) or any self-hosted FeedKeeper Core instance.
+
+#### FeedKeeper Core (MIT)
 
 <p align="left">
   <a href="https://github.com/visualfusion/feedkeeper/releases"><img src="https://img.shields.io/github/v/release/visualfusion/feedkeeper?style=flat-square&label=release" alt="Latest release" /></a>
@@ -57,118 +53,71 @@ A high-end editorial RSS reader designed natively for the Apple ecosystem, avail
   <img src="https://img.shields.io/badge/MCP-Streamable_HTTP-8A2BE2?style=flat-square" alt="MCP" />
 </p>
 
-A lightweight, MIT-licensed, self-hosted RSS server and remote MCP server built with Node.js, Express, and SQLite FTS5.
+A multi-user, self-hosted RSS, podcast, and YouTube server built on Node.js, Express, and SQLite FTS5, with a web UI in English, German, Japanese, and Russian.
 
-- Native, authenticated MCP endpoint with OAuth sign-in or personal access tokens, so Claude, ChatGPT, and other MCP clients can read, search, triage, and curate feeds directly.
+- Ships with an authenticated remote MCP endpoint (`/mcp`) supporting OAuth and personal access tokens so Claude, ChatGPT, and other MCP clients can read, search, and organize feeds.
 - Listed in the official MCP Registry (`io.github.visualfusion/feedkeeper`) and verified in Claude's connector directory.
-- Runs with Docker or without any setup via `npx feedkeeper`; your data stays in your own SQLite database.
+- Exposes an OpenAPI REST API (`/api/v1`) and runs via Docker (`amd64` / `arm64`) or `npx feedkeeper`.
+
+### ProjectPulse
+
+A local Git dashboard for developers working across multiple repositories, available as a free macOS app and an open-source plugin for Google Antigravity.
+
+[Download for macOS](https://www.visualfusion.de/en/projectpulse) · [Antigravity Plugin (GitHub)](https://github.com/visualfusion/projectpulse) · [Homebrew Tap](https://github.com/visualfusion/homebrew-tap)
+
+<p align="left">
+  <a href="https://github.com/visualfusion/projectpulse"><img src="https://img.shields.io/badge/Plugin-MIT-green?style=flat-square" alt="MIT License" /></a>
+  <img src="https://img.shields.io/badge/macOS-26%2B_Liquid_Glass-007AFF?style=flat-square&logo=apple&logoColor=white" alt="macOS 26+" />
+  <img src="https://img.shields.io/badge/MCP-stdio-8A2BE2?style=flat-square" alt="MCP stdio" />
+</p>
+
+- The native macOS app is built with Swift 6, SwiftUI, and Liquid Glass for macOS 26+. It calls system `git` without a sandbox and includes live `FSEvents` monitoring, a menu bar status item, inline text and visual image diffs, a quick-edit document viewer, and Sparkle 2 auto-updates.
+- Distributed as a Developer ID signed and notarized `.dmg` or via Homebrew: `brew install --cask visualfusion/tap/projectpulse`.
+- The [Antigravity plugin](https://github.com/visualfusion/projectpulse) brings local repository status, staging, commits, branches, stashes, and diffs into the Antigravity side pane over local stdio MCP.
+- Both editions are localized in English, German, and Japanese and avoid destructive flags (`--force`, `--no-verify`, `--tags`).
 
 ### LumiGlass
-A native smart home client unifying Apple HomeKit and Home Assistant into a cohesive Liquid Glass interface. Currently in development.
 
-[**Visit lumiglass.app ↗**](https://lumiglass.app) &nbsp;·&nbsp; [**Roadmap & Architecture ↗**](https://www.visualfusion.de/lumiglass#roadmap)
+A native smart home client combining Apple HomeKit and Home Assistant in a Liquid Glass interface. In development.
 
-- Built with Swift 6 and SwiftUI, leveraging Apple's native Liquid Glass APIs and modern concurrency, with a Mac Catalyst app for full HomeKit support on macOS.
-- Hybrid mode running HomeKit (`HMHomeManager`) and Home Assistant (WebSocket API, local discovery, remote access) side by side, with duplicate devices and rooms merged automatically.
-- Real-time controls for lighting, climate, shading, locks, and sensors, 24-hour history charts, plus on-device integrations for MusicKit, EventKit, WeatherKit, and AlarmKit.
+[lumiglass.app](https://lumiglass.app) · [Roadmap](https://www.visualfusion.de/en/lumiglass#roadmap)
+
+- Built with Swift 6 and SwiftUI for iOS, iPadOS, and macOS (Mac Catalyst for full HomeKit support on the Mac).
+- Runs Apple Home (`HMHomeManager`) and Home Assistant (WebSocket API, local discovery, remote access) side by side, merging duplicate devices and rooms.
+- Controls lighting, climate, shading, locks, and sensors, with 24-hour Home Assistant history charts and on-device MusicKit, EventKit, WeatherKit, and AlarmKit integrations.
 - Localized in German, English, and Japanese.
 
 ---
 
-## Technical Disciplines
+## Stack
 
-### Native Apple Ecosystem
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Swift-6.0-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift 6" />
-  <img src="https://img.shields.io/badge/SwiftUI-Apple_Platforms-007AFF?style=flat-square&logo=apple&logoColor=white" alt="SwiftUI" />
-  <img src="https://img.shields.io/badge/Xcode-27+-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode" />
-  <img src="https://img.shields.io/badge/HomeKit-HMHomeManager-FF9500?style=flat-square&logo=apple&logoColor=white" alt="HomeKit" />
-  <img src="https://img.shields.io/badge/Home_Assistant-WS_API-41BDF5?style=flat-square&logo=homeassistant&logoColor=white" alt="Home Assistant" />
-  <img src="https://img.shields.io/badge/WebKit-Native_Integration-000000?style=flat-square&logo=safari&logoColor=white" alt="WebKit" />
-</p>
-
-- Swift 6, SwiftUI, Swift Concurrency
-- AppKit, Mac Catalyst, StoreKit 2, WebKit
-- HomeKit (`HMHomeManager`), EventKit, WeatherKit, MusicKit, AlarmKit
-- SQLite, FTS5, Data Protection Keychain
-- App Store distribution with Xcode Cloud and TestFlight
-
-### UI/UX Design & Frontend Architecture
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Figma-Design_Systems-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-v3_%2F_v4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Three.js-WebGL_3D-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-</p>
-
-- Figma, Sketch, Adobe Creative Cloud, Affinity Suite
-- Design systems, design tokens, responsive typography
-- React 19 / 18, TypeScript, modern JavaScript, Tailwind CSS
-- Three.js, WebGL, interactive 3D graphics
-- Vite, build-time prerendering (SSG), Single Page Applications
-- Multilingual interfaces (DE / EN / JA) with BudouX phrase breaking and dedicated Japanese typography
-- Accessibility (WCAG 2.1 AA) and Core Web Vitals optimization
-
-### Backend, APIs & Infrastructure
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/MCP-Streamable_HTTP-8A2BE2?style=flat-square" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/PHP-8.4-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.4" />
-  <img src="https://img.shields.io/badge/Craft_CMS_5-GraphQL-E5422B?style=flat-square&logo=craftcms&logoColor=white" alt="Craft CMS 5" />
-  <img src="https://img.shields.io/badge/Contao-Enterprise_CMS-F1592A?style=flat-square&logo=contao&logoColor=white" alt="Contao" />
-  <img src="https://img.shields.io/badge/SQLite_FTS5-Full--Text_Search-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite FTS5" />
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-Edge_Proxy-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
-  <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-</p>
-
-- Craft CMS 5 (Headless, GraphQL), Contao, WordPress
-- Node.js, Express, PHP 8.4
-- Model Context Protocol servers (Streamable HTTP, OAuth with PKCE, scoped access tokens)
-- SQLite, MariaDB, MySQL
-- Cloudflare Workers (Edge proxy and static delivery)
-- Docker, Coolify, Debian Linux container administration
-- Automated CI/CD pipelines via GitHub Actions and npm Trusted Publishing
+- Apple platforms: Swift 6, SwiftUI, Swift Concurrency, AppKit, Mac Catalyst, StoreKit 2, WebKit, HomeKit, AVPlayer, SQLite FTS5, Xcode Cloud, Sparkle 2
+- Design & web: Figma, Sketch, Affinity Suite, React, TypeScript, Tailwind CSS, Three.js / WebGL, Vite SSG, BudouX (Japanese line breaking), WCAG 2.1 AA
+- Backend & ops: Node.js, Express, Model Context Protocol (Streamable HTTP, stdio, OAuth PKCE), PHP, Craft CMS 5 (GraphQL), Contao, SQLite, MariaDB, Cloudflare Workers, Docker, Coolify, GitHub Actions
 
 ---
 
-## Spoken Languages
+## Background
 
-- German: Native
-- English: Fluent
-- Japanese: Advanced (intercultural background; Tokyo is my second home)
-- Italian: Basic
+Certified Digital Media Specialist (*Geprüfter Medienfachwirt Digital IHK*). Over the past two decades I have designed and built web platforms, campaigns, and interfaces for organizations including Porsche Holding, Porsche Bank, XXXLutz, Procter & Gamble, Nestlé, Pampers, Unilever, Nivea (Beiersdorf), Bertelsmann Group, Disney Channel, and the Salzburg Easter Festival.
 
----
-
-## Background & Selected Brands
-
-As a certified Digital Media Specialist (*Geprüfter Medienfachwirt Digital IHK*), I have architected and engineered platforms, digital campaigns, and user interfaces across diverse sectors.
-
-Selected brands and institutions:
-- Automotive & Retail: Porsche Holding, Porsche Bank, XXXLutz
-- Consumer Goods & FMCG: Procter & Gamble, Nestlé, Pampers, Unilever, Nivea (Beiersdorf)
-- Media & Culture: Bertelsmann Group, Disney Channel, Salzburg Easter Festival
+Languages: German (native), English (fluent), Japanese (advanced), Italian (basic).
 
 ---
 
-## Principles
+## How I Work
 
-- Native ergonomics: Native platforms deserve genuine system design, fluid physics, and platform conventions instead of web-wrapper abstractions.
-- Privacy by design: No commercial tracking cookies, no surveillance analytics, and strict data boundaries at all system edges.
-- Durability: Readable, strictly typed code with minimal third-party dependencies built for long-term maintainability.
+- Native apps should use native controls, keyboard shortcuts, and platform conventions.
+- No ad trackers or telemetry in local tools.
+- Small dependency graphs and typed codebases that stay readable years later.
 
 ---
 
 ## Connect
 
-- Website & Portfolio: [christianhamann.de](https://christianhamann.de)
-- Studio: [visualfusion.de](https://www.visualfusion.de)
-- FeedKeeper on the App Store: [apps.apple.com/app/id6819176523](https://apps.apple.com/app/id6819176523)
-- Open Source RSS & MCP Server: [github.com/visualfusion/feedkeeper](https://github.com/visualfusion/feedkeeper)
+- Portfolio: [christianhamann.de](https://christianhamann.de)
+- Studio: [visualfusion.de](https://www.visualfusion.de/en)
+- FeedKeeper: [App Store](https://apps.apple.com/app/id6819176523) · [github.com/visualfusion/feedkeeper](https://github.com/visualfusion/feedkeeper)
+- ProjectPulse: [visualfusion.de/projectpulse](https://www.visualfusion.de/en/projectpulse) · [github.com/visualfusion/projectpulse](https://github.com/visualfusion/projectpulse)
 - LinkedIn: [linkedin.com/in/christian-r-hamann](https://linkedin.com/in/christian-r-hamann)
 - Email: christian.hamann@visualfusion.de
